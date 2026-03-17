@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Advanced Typing Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Typing Speed Test 🚀</h1>
+
+<select id="timeSelect">
+<option value="30">30 sec</option>
+<option value="60" selected>60 sec</option>
+<option value="120">120 sec</option>
+</select>
+
+<p id="quote"></p>
+
+<input type="text" id="input" placeholder="Start typing..." />
+
+<div class="stats">
+<p>Time: <span id="time">60</span></p>
+<p>WPM: <span id="wpm">0</span></p>
+<p>Accuracy: <span id="accuracy">100</span>%</p>
+</div>
+
+<div class="progress">
+<div id="progressBar"></div>
+</div>
+
+<button onclick="startTest()">Start</button>
+<button onclick="restartTest()">Restart</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
